@@ -1,0 +1,757 @@
+/* General page settings */
+
+* {
+    box-sizing: border-box;
+}
+.header-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-form input {
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.search-form button {
+    padding: 8px 14px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    white-space: nowrap;
+    border: 0;
+    clip: rect(0, 0, 0, 0);
+}
+
+@media (min-width: 641px) {
+    .header-top {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Arial, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Header */
+header {
+    padding: 20px;
+}
+
+/* Logo */
+.logo {
+    display: block;
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Search navigation */
+.navi {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navi input {
+    padding: 8px 10px;
+    font-size: 1rem;
+}
+
+.search-btn button {
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+/* Page heading */
+.head-name {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    margin: 0;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* Main navigation */
+.container {
+    padding: 10px;
+}
+
+.container ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.container a {
+    text-decoration: none;
+}
+
+/* Content container */
+.container2 {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Contact form */
+.formula {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.formula form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-field input,
+.form-field textarea {
+    width: 100%;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.form-field textarea {
+    min-height: 180px;
+    resize: vertical;
+}
+
+.formula button {
+    padding: 12px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Legal pages */
+.legal-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.legal-page section {
+    margin-bottom: 35px;
+}
+
+.legal-page h2 {
+    margin-bottom: 10px;
+}
+
+.legal-page p {
+    line-height: 1.7;
+}
+
+.legal-page a {
+    overflow-wrap: anywhere;
+}
+
+.project-notice {
+    padding: 15px;
+    border: 1px solid #999;
+    border-radius: 6px;
+}
+
+@media (min-width: 641px) {
+    .legal-page {
+        padding: 40px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .legal-page {
+        padding: 60px;
+    }
+}
+
+/* Location page */
+.location-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Introduction section */
+.location-introduction {
+    max-width: 900px;
+    margin: 0 auto 40px;
+}
+
+.location-introduction p {
+    line-height: 1.7;
+}
+
+/* Map and information layout */
+.location-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Map card */
+.map-card {
+    width: 100%;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.map-card h2 {
+    margin-top: 0;
+}
+
+/* Embedded map */
+.location-map {
+    display: block;
+    width: 100%;
+    min-height: 350px;
+    border: 0;
+    border-radius: 6px;
+}
+
+/* Information column */
+.location-information {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Individual information cards */
+.information-card {
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.information-card h2 {
+    margin-top: 0;
+}
+
+.information-card p,
+.information-card address {
+    line-height: 1.7;
+}
+
+.information-card address {
+    font-style: normal;
+}
+
+/* Opening hours table */
+.opening-hours {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.opening-hours th,
+.opening-hours td {
+    padding: 10px 5px;
+    border-bottom: 1px solid #dddddd;
+    text-align: left;
+}
+
+.opening-hours th {
+    width: 50%;
+    font-weight: 600;
+}
+
+.opening-hours tr:last-child th,
+.opening-hours tr:last-child td {
+    border-bottom: none;
+}
+
+/* Registration link */
+.register-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 18px;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link:hover,
+.register-link:focus {
+    text-decoration: underline;
+}
+
+/* Project information notice */
+.project-notice {
+    padding: 15px;
+    border: 1px solid #999999;
+    border-radius: 6px;
+}
+
+/* Tablet */
+@media (min-width: 641px) {
+    .location-page {
+        padding: 40px;
+    }
+
+    .location-map {
+        min-height: 420px;
+    }
+
+    .location-information {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Laptop and desktop */
+@media (min-width: 1024px) {
+    .location-page {
+        padding: 60px;
+    }
+
+    .location-layout {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr;
+        align-items: start;
+    }
+
+    .location-map {
+        min-height: 520px;
+    }
+
+    .location-information {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+/* Registration page */
+.register-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Introduction */
+.register-introduction {
+    max-width: 850px;
+    margin: 0 auto 40px;
+}
+
+.register-introduction p {
+    line-height: 1.7;
+}
+
+/* Form section */
+.register-form-section {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Main donation form */
+.donation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Form groups */
+.form-group {
+    margin: 0;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.form-group legend {
+    padding: 0 8px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* General form fields */
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-field label {
+    font-weight: 600;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+/* Radio buttons */
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.radio-option input {
+    width: auto;
+    margin: 0;
+}
+
+.radio-option label {
+    cursor: pointer;
+}
+
+/* Address rows */
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Address field widths */
+.street-field,
+.city-field {
+    flex: 2;
+}
+
+.house-number-field,
+.postal-code-field {
+    flex: 1;
+}
+
+/* Pickup address section */
+.pickup-address-section[hidden] {
+    display: none;
+}
+
+/* Validation message */
+.form-message {
+    min-height: 24px;
+    margin: 15px 0 0;
+    font-weight: 600;
+}
+
+/* Form buttons */
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-actions button,
+.confirmation-section button {
+    padding: 12px 20px;
+    border: 1px solid #555555;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.primary-button {
+    font-weight: 600;
+}
+
+.secondary-button {
+    background: transparent;
+}
+
+.form-actions button:hover,
+.form-actions button:focus,
+.confirmation-section button:hover,
+.confirmation-section button:focus {
+    text-decoration: underline;
+}
+
+/* Confirmation section */
+.confirmation-section {
+    max-width: 850px;
+    margin: 40px auto 0;
+    padding: 25px;
+    border: 1px solid #999999;
+    border-radius: 8px;
+}
+
+.confirmation-section[hidden] {
+    display: none;
+}
+
+.confirmation-section h2 {
+    margin-top: 0;
+}
+
+/* Confirmation details */
+.confirmation-details {
+    margin: 25px 0;
+}
+
+.confirmation-details div {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding: 12px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+.confirmation-details div:last-child {
+    border-bottom: none;
+}
+
+.confirmation-details dt {
+    font-weight: 700;
+}
+
+.confirmation-details dd {
+    margin: 0;
+}
+
+/* Tablet */
+@media (min-width: 641px) {
+    .register-page {
+        padding: 40px;
+    }
+
+    .form-row {
+        flex-direction: row;
+        align-items: flex-end;
+    }
+
+    .form-actions {
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+
+    .confirmation-details div {
+        grid-template-columns: 200px 1fr;
+        align-items: center;
+    }
+}
+
+/* Laptop and desktop */
+@media (min-width: 1024px) {
+    .register-page {
+        padding: 60px;
+    }
+
+    .form-group {
+        padding: 25px;
+    }
+}
+
+/* Confirmation page */
+.confirmation-page {
+    max-width: 900px;
+    min-height: 60vh;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Confirmation card */
+.confirmation-section {
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #999999;
+    border-radius: 8px;
+}
+
+.confirmation-section[hidden] {
+    display: none;
+}
+
+.confirmation-section h2 {
+    margin-top: 0;
+}
+
+/* Confirmation details */
+.confirmation-details {
+    margin: 30px 0;
+}
+
+.confirmation-details div {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 14px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+.confirmation-details div:last-child {
+    border-bottom: none;
+}
+
+.confirmation-details dt {
+    font-weight: 700;
+}
+
+.confirmation-details dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Confirmation buttons */
+.confirmation-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.confirmation-actions button {
+    padding: 12px 20px;
+    border: 1px solid #555555;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.confirmation-actions button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Save information */
+.save-status {
+    min-height: 24px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.storage-notice {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Tablet */
+@media (min-width: 641px) {
+    .confirmation-page {
+        padding: 40px;
+    }
+
+    .confirmation-details div {
+        grid-template-columns: 220px 1fr;
+        align-items: start;
+    }
+
+    .confirmation-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+/* Laptop and desktop */
+@media (min-width: 1024px) {
+    .confirmation-page {
+        padding: 60px;
+    }
+
+    .confirmation-section {
+        padding: 35px;
+    }
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+}
+
+footer nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Tablet */
+@media (min-width: 641px) {
+    header {
+        position: relative;
+    }
+
+    .logo {
+        width: 220px;
+    }
+
+    .head-name {
+        font-size: 25px;
+    }
+
+    .container ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .container2 {
+        padding: 40px;
+    }
+}
+
+/* Laptop and desktop */
+@media (min-width: 1024px) {
+    .logo {
+        width: 250px;
+    }
+
+    .head-name {
+        font-size: 30px;
+    }
+
+    .container2 {
+        padding: 60px;
+    }
+}

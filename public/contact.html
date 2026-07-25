@@ -1,0 +1,294 @@
+<!-- Web project IU International -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title data-i18n="contact_page_title">
+        Contact | ClotheShare
+    </title>
+
+    <!-- Bootstrap CSS Framework -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- ClotheShare CSS -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- ClotheShare JavaScript -->
+    <script src="../script.js" defer></script>
+</head>
+
+<body data-i18n-base="..">
+
+    <header>
+        <div class="header-top">
+
+            <a
+                href="../index.html"
+                aria-label="ClotheShare home"
+                data-i18n-aria-label="home_aria"
+            >
+                <img
+                    class="logo"
+                    src="../assets/img/logo.png"
+                    alt="ClotheShare logo"
+                    data-i18n-alt="logo_alt"
+                >
+            </a>
+
+            <form class="search-form" action="#" method="get">
+
+                <label
+                    for="site-search"
+                    class="visually-hidden"
+                    data-i18n="search_label"
+                >
+                    Search website
+                </label>
+
+                <input
+                    class="form-control form-control-sm"
+                    type="search"
+                    id="site-search"
+                    name="search"
+                    placeholder="Search"
+                    data-i18n-placeholder="search_placeholder"
+                >
+
+                <button
+                    class="btn btn-outline-secondary btn-sm"
+                    type="submit"
+                    data-i18n="search_button"
+                >
+                    Search
+                </button>
+
+            </form>
+        </div>
+
+        <div class="head-name">
+            <h1 data-i18n="contact_header">
+                Get in touch with us
+            </h1>
+        </div>
+
+        <nav
+            class="container"
+            aria-label="Main navigation"
+            data-i18n-aria-label="main_navigation"
+        >
+            <ul>
+                <li>
+                    <a
+                        href="../index.html"
+                        data-i18n="nav_home"
+                    >
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="../register.html"
+                        data-i18n="nav_register"
+                    >
+                        Register Donation
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./map.html"
+                        data-i18n="nav_map"
+                    >
+                        Map
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./contact.html"
+                        data-i18n="nav_contact"
+                    >
+                        Contact
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./datenschutz.html"
+                        data-i18n="nav_privacy"
+                    >
+                        Privacy
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./impressum.html"
+                        data-i18n="nav_imprint"
+                    >
+                        Imprint
+                    </a>
+                </li>
+
+                <!-- Language selection -->
+                <li
+                    class="language-switcher"
+                    aria-label="Language selection"
+                    data-i18n-aria-label="language_selection"
+                >
+                    <button
+                        type="button"
+                        class="btn btn-outline-secondary btn-sm"
+                        data-language="en"
+                    >
+                        EN
+                    </button>
+
+                    <button
+                        type="button"
+                        class="btn btn-outline-secondary btn-sm"
+                        data-language="de"
+                    >
+                        DE
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <section class="formula">
+
+            <form action="#" method="post">
+
+                <div class="form-field">
+
+                    <label
+                        for="guest-name"
+                        data-i18n="contact_name"
+                    >
+                        Name
+                    </label>
+
+                    <input
+                        class="form-control"
+                        type="text"
+                        id="guest-name"
+                        name="guest_name"
+                        placeholder="Enter your name"
+                        data-i18n-placeholder="contact_name_placeholder"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-field">
+
+                    <label
+                        for="user-email"
+                        data-i18n="contact_email"
+                    >
+                        E-mail
+                    </label>
+
+                    <input
+                        class="form-control"
+                        type="email"
+                        id="user-email"
+                        name="user_email"
+                        placeholder="Enter your e-mail"
+                        data-i18n-placeholder="contact_email_placeholder"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-field">
+
+                    <label
+                        for="user-message"
+                        data-i18n="contact_message"
+                    >
+                        Message
+                    </label>
+
+                    <textarea
+                        class="form-control"
+                        id="user-message"
+                        name="user_message"
+                        placeholder="Enter your message"
+                        data-i18n-placeholder="contact_message_placeholder"
+                        rows="8"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    class="btn btn-primary"
+                    type="submit"
+                    data-i18n="contact_send"
+                >
+                    Send message
+                </button>
+
+            </form>
+
+        </section>
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 ClotheShare</p>
+
+        <nav
+            aria-label="Legal and social navigation"
+            data-i18n-aria-label="footer_navigation"
+        >
+            <a
+                href="./datenschutz.html"
+                data-i18n="nav_privacy"
+            >
+                Privacy
+            </a>
+
+            <a
+                href="./impressum.html"
+                data-i18n="nav_imprint"
+            >
+                Imprint
+            </a>
+
+            <a
+                href="https://www.facebook.com/WebAppStartup"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Facebook
+            </a>
+
+            <a
+                href="https://www.instagram.com/WebAppStartup"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Instagram
+            </a>
+        </nav>
+    </footer>
+
+</body>
+</html>

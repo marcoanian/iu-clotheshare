@@ -1,0 +1,442 @@
+<!-- Web project IU International -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title data-i18n="map_page_title">
+        Location and Opening Hours | ClotheShare
+    </title>
+
+    <!-- Bootstrap CSS Framework -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- ClotheShare CSS -->
+    <link rel="stylesheet" href="../style.css">
+
+    <!-- ClotheShare JavaScript -->
+    <script src="../script.js" defer></script>
+</head>
+
+<body data-i18n-src="../assets/i18n/translation.json">
+
+    <header>
+        <div class="header-top">
+
+            <a
+                href="../index.html"
+                aria-label="ClotheShare home"
+                data-i18n-aria-label="home_aria"
+            >
+                <img
+                    class="logo"
+                    src="../assets/img/logo.png"
+                    alt="ClotheShare logo"
+                    data-i18n-alt="logo_alt"
+                >
+            </a>
+
+            <form class="search-form" action="#" method="get">
+
+                <label
+                    for="site-search"
+                    class="visually-hidden"
+                    data-i18n="search_label"
+                >
+                    Search website
+                </label>
+
+                <input
+                    class="form-control form-control-sm"
+                    type="search"
+                    id="site-search"
+                    name="search"
+                    placeholder="Search"
+                    data-i18n-placeholder="search_placeholder"
+                >
+
+                <button
+                    class="btn btn-outline-secondary btn-sm"
+                    type="submit"
+                    data-i18n="search_button"
+                >
+                    Search
+                </button>
+
+            </form>
+        </div>
+
+        <div class="head-name">
+            <h1 data-i18n="map_header">
+                Location and Opening Hours
+            </h1>
+        </div>
+
+        <nav
+            class="container"
+            aria-label="Main navigation"
+            data-i18n-aria-label="main_navigation"
+        >
+            <ul>
+                <li>
+                    <a
+                        href="../index.html"
+                        data-i18n="nav_home"
+                    >
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="../register.html"
+                        data-i18n="nav_register"
+                    >
+                        Register Donation
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./map.html"
+                        data-i18n="nav_map"
+                    >
+                        Map
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./contact.html"
+                        data-i18n="nav_contact"
+                    >
+                        Contact
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./datenschutz.html"
+                        data-i18n="nav_privacy"
+                    >
+                        Privacy
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./impressum.html"
+                        data-i18n="nav_imprint"
+                    >
+                        Imprint
+                    </a>
+                </li>
+
+                <!-- Language selection -->
+                <li
+                    class="language-switcher"
+                    aria-label="Language selection"
+                    data-i18n-aria-label="language_selection"
+                >
+                    <button
+                        type="button"
+                        class="btn btn-outline-secondary btn-sm"
+                        data-language="en"
+                    >
+                        EN
+                    </button>
+
+                    <button
+                        type="button"
+                        class="btn btn-outline-secondary btn-sm"
+                        data-language="de"
+                    >
+                        DE
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main class="location-page">
+
+        <section class="location-introduction">
+
+            <h2 data-i18n="map_visit_title">
+                Visit our local office
+            </h2>
+
+            <p data-i18n="map_visit_text">
+                Clothing donations can be delivered directly to our local office
+                during the opening hours listed below. Our team will register
+                your donation and help you select a current crisis region.
+            </p>
+
+            <p
+                class="project-notice"
+                data-i18n="map_project_notice"
+            >
+                The address, telephone number and opening hours shown on this
+                page are fictional and are used only for this university project.
+            </p>
+
+        </section>
+
+
+        <section class="location-layout">
+
+            <!-- Map -->
+            <div class="map-card">
+
+                <h2 data-i18n="map_location_title">
+                    Our location
+                </h2>
+
+                <iframe
+                    class="location-map"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=13.365%2C52.500%2C13.445%2C52.540&amp;layer=mapnik&amp;marker=52.520%2C13.405"
+                    title="Map showing the fictional ClotheShare office in Berlin"
+                    data-i18n-title="map_iframe_title"
+                    loading="lazy"
+                    referrerpolicy="no-referrer"
+                ></iframe>
+
+                <p>
+                    <a
+                        href="https://www.openstreetmap.org/?mlat=52.520&amp;mlon=13.405#map=14/52.520/13.405"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        data-i18n="map_open_large"
+                    >
+                        Open larger map
+                    </a>
+                </p>
+
+            </div>
+
+
+            <div class="location-information">
+
+                <!-- Address -->
+                <section class="information-card">
+
+                    <h2 data-i18n="map_address_title">
+                        Address
+                    </h2>
+
+                    <address>
+                        ClotheShare e.V.<br>
+                        Donation Street 10<br>
+                        10115 Berlin<br>
+                        <span data-i18n="map_country">Germany</span>
+                    </address>
+
+                </section>
+
+
+                <!-- Opening hours -->
+                <section class="information-card">
+
+                    <h2 data-i18n="map_opening_hours">
+                        Opening hours
+                    </h2>
+
+                    <table class="opening-hours">
+                        <tbody>
+
+                            <tr>
+                                <th
+                                    scope="row"
+                                    data-i18n="day_monday"
+                                >
+                                    Monday
+                                </th>
+
+                                <td>09:00 – 17:00</td>
+                            </tr>
+
+                            <tr>
+                                <th
+                                    scope="row"
+                                    data-i18n="day_tuesday"
+                                >
+                                    Tuesday
+                                </th>
+
+                                <td>09:00 – 17:00</td>
+                            </tr>
+
+                            <tr>
+                                <th
+                                    scope="row"
+                                    data-i18n="day_wednesday"
+                                >
+                                    Wednesday
+                                </th>
+
+                                <td>09:00 – 17:00</td>
+                            </tr>
+
+                            <tr>
+                                <th
+                                    scope="row"
+                                    data-i18n="day_thursday"
+                                >
+                                    Thursday
+                                </th>
+
+                                <td>10:00 – 19:00</td>
+                            </tr>
+
+                            <tr>
+                                <th
+                                    scope="row"
+                                    data-i18n="day_friday"
+                                >
+                                    Friday
+                                </th>
+
+                                <td>09:00 – 15:00</td>
+                            </tr>
+
+                            <tr>
+                                <th
+                                    scope="row"
+                                    data-i18n="day_saturday"
+                                >
+                                    Saturday
+                                </th>
+
+                                <td>10:00 – 14:00</td>
+                            </tr>
+
+                            <tr>
+                                <th
+                                    scope="row"
+                                    data-i18n="day_sunday"
+                                >
+                                    Sunday
+                                </th>
+
+                                <td data-i18n="closed">
+                                    Closed
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </section>
+
+
+                <!-- Contact -->
+                <section class="information-card">
+
+                    <h2 data-i18n="map_contact_title">
+                        Contact
+                    </h2>
+
+                    <p>
+                        <span data-i18n="telephone">
+                            Telephone:
+                        </span>
+
+                        <a href="tel:+493012345678">
+                            +49 30 12345678
+                        </a>
+                    </p>
+
+                    <p>
+                        <span data-i18n="email">
+                            E-mail:
+                        </span>
+
+                        <a href="mailto:contact@clotheshare.example">
+                            contact@clotheshare.example
+                        </a>
+                    </p>
+
+                </section>
+
+
+                <!-- Donation information -->
+                <section class="information-card">
+
+                    <h2 data-i18n="map_donation_information_title">
+                        Donation information
+                    </h2>
+
+                    <p data-i18n="map_donation_information_text">
+                        Please register your clothing donation before visiting
+                        the office. For a personal delivery, select
+                        “Drop-off at our office” during registration.
+                    </p>
+
+                    <a
+                        class="register-link"
+                        href="../register.html"
+                        data-i18n="map_register_link"
+                    >
+                        Register a donation
+                    </a>
+
+                </section>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>&copy; 2026 ClotheShare</p>
+
+        <nav
+            aria-label="Legal and social navigation"
+            data-i18n-aria-label="footer_navigation"
+        >
+            <a
+                href="./datenschutz.html"
+                data-i18n="nav_privacy"
+            >
+                Privacy
+            </a>
+
+            <a
+                href="./impressum.html"
+                data-i18n="nav_imprint"
+            >
+                Imprint
+            </a>
+
+            <a
+                href="https://www.facebook.com/WebAppStartup"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Facebook
+            </a>
+
+            <a
+                href="https://www.instagram.com/WebAppStartup"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Instagram
+            </a>
+
+        </nav>
+
+    </footer>
+
+</body>
+</html>

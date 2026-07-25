@@ -1,0 +1,593 @@
+<!-- Web project IU International -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title data-i18n="register_page_title">
+        Register a Donation | ClotheShare
+    </title>
+
+    <!-- Bootstrap CSS Framework -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- ClotheShare CSS -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- ClotheShare JavaScript -->
+    <script src="./script.js" defer></script>
+</head>
+
+<body data-i18n-src="./assets/i18n/translation.json">
+
+    <header>
+        <div class="header-top">
+
+            <a
+                href="./index.html"
+                aria-label="ClotheShare home"
+                data-i18n-aria-label="home_aria"
+            >
+                <img
+                    class="logo"
+                    src="./assets/img/logo.png"
+                    alt="ClotheShare logo"
+                    data-i18n-alt="logo_alt"
+                >
+            </a>
+
+            <form class="search-form" action="#" method="get">
+
+                <label
+                    for="site-search"
+                    class="visually-hidden"
+                    data-i18n="search_label"
+                >
+                    Search website
+                </label>
+
+                <input
+                    class="form-control form-control-sm"
+                    type="search"
+                    id="site-search"
+                    name="search"
+                    placeholder="Search"
+                    data-i18n-placeholder="search_placeholder"
+                >
+
+                <button
+                    class="btn btn-outline-secondary btn-sm"
+                    type="submit"
+                    data-i18n="search_button"
+                >
+                    Search
+                </button>
+
+            </form>
+        </div>
+
+        <div class="head-name">
+            <h1 data-i18n="register_header">
+                Register Your Clothing Donation
+            </h1>
+        </div>
+
+        <nav
+            class="container"
+            aria-label="Main navigation"
+            data-i18n-aria-label="main_navigation"
+        >
+            <ul>
+                <li>
+                    <a
+                        href="./index.html"
+                        data-i18n="nav_home"
+                    >
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./register.html"
+                        data-i18n="nav_register"
+                    >
+                        Register Donation
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./public/map.html"
+                        data-i18n="nav_map"
+                    >
+                        Map
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./public/contact.html"
+                        data-i18n="nav_contact"
+                    >
+                        Contact
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./public/datenschutz.html"
+                        data-i18n="nav_privacy"
+                    >
+                        Privacy
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="./public/impressum.html"
+                        data-i18n="nav_imprint"
+                    >
+                        Imprint
+                    </a>
+                </li>
+
+                <!-- Language selection -->
+                <li
+                    class="language-switcher"
+                    aria-label="Language selection"
+                    data-i18n-aria-label="language_selection"
+                >
+                    <button
+                        type="button"
+                        class="btn btn-outline-secondary btn-sm"
+                        data-language="en"
+                    >
+                        EN
+                    </button>
+
+                    <button
+                        type="button"
+                        class="btn btn-outline-secondary btn-sm"
+                        data-language="de"
+                    >
+                        DE
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main class="register-page">
+
+        <section class="register-introduction">
+
+            <h2 data-i18n="register_title">
+                Donation Registration
+            </h2>
+
+            <p data-i18n="register_intro">
+                Please complete the form below to register your clothing donation.
+                You can either deliver the donation personally to our local office
+                or request collection by our donation vehicle.
+            </p>
+
+            <p
+                class="project-notice"
+                data-i18n="project_notice"
+            >
+                This form is part of a fictional university project.
+                No real donations or personal data are submitted.
+            </p>
+
+        </section>
+
+
+        <section class="register-form-section">
+
+            <form
+                id="donation-form"
+                class="donation-form"
+                action="#"
+                method="post"
+                data-office-postal-code="10115"
+            >
+
+                <!-- Donation method -->
+                <fieldset class="form-group">
+
+                    <legend data-i18n="legend_donation_method">
+                        1. Select the donation method
+                    </legend>
+
+                    <div class="radio-option">
+
+                        <input
+                            type="radio"
+                            id="office-drop-off"
+                            name="donation_method"
+                            value="office"
+                            required
+                        >
+
+                        <label
+                            for="office-drop-off"
+                            data-i18n="office_delivery"
+                        >
+                            Drop-off at our office
+                        </label>
+
+                    </div>
+
+
+                    <div class="radio-option">
+
+                        <input
+                            type="radio"
+                            id="pickup"
+                            name="donation_method"
+                            value="pickup"
+                            required
+                        >
+
+                        <label
+                            for="pickup"
+                            data-i18n="collection"
+                        >
+                            Collection by donation vehicle
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+
+                <!-- Clothing type -->
+                <fieldset class="form-group">
+
+                    <legend data-i18n="legend_clothing_type">
+                        2. Select the type of clothing
+                    </legend>
+
+                    <div class="form-field">
+
+                        <label
+                            for="clothing-type"
+                            data-i18n="clothing_type"
+                        >
+                            Type of clothing
+                        </label>
+
+                        <select
+                            class="form-select"
+                            id="clothing-type"
+                            name="clothing_type"
+                            required
+                        >
+                            <option
+                                value=""
+                                data-i18n="please_select"
+                            >
+                                Please select
+                            </option>
+
+                            <option
+                                value="jackets"
+                                data-i18n="clothing_jackets"
+                            >
+                                Jackets and coats
+                            </option>
+
+                            <option
+                                value="shirts"
+                                data-i18n="clothing_shirts"
+                            >
+                                Shirts and tops
+                            </option>
+
+                            <option
+                                value="trousers"
+                                data-i18n="clothing_trousers"
+                            >
+                                Trousers and jeans
+                            </option>
+
+                            <option
+                                value="children"
+                                data-i18n="clothing_children"
+                            >
+                                Children's clothing
+                            </option>
+
+                            <option
+                                value="shoes"
+                                data-i18n="clothing_shoes"
+                            >
+                                Shoes
+                            </option>
+
+                            <option
+                                value="blankets"
+                                data-i18n="clothing_blankets"
+                            >
+                                Blankets
+                            </option>
+
+                            <option
+                                value="mixed"
+                                data-i18n="clothing_mixed"
+                            >
+                                Mixed clothing
+                            </option>
+
+                        </select>
+                    </div>
+
+                </fieldset>
+
+
+                <!-- Crisis region -->
+                <fieldset class="form-group">
+
+                    <legend data-i18n="legend_crisis_region">
+                        3. Select a crisis region
+                    </legend>
+
+                    <div class="form-field">
+
+                        <label
+                            for="crisis-region"
+                            data-i18n="crisis_region"
+                        >
+                            Crisis region
+                        </label>
+
+                        <select
+                            class="form-select"
+                            id="crisis-region"
+                            name="crisis_region"
+                            required
+                        >
+                            <option
+                                value=""
+                                data-i18n="please_select"
+                            >
+                                Please select
+                            </option>
+
+                            <option
+                                value="region-north"
+                                data-i18n="region_north"
+                            >
+                                Northern Relief Region
+                            </option>
+
+                            <option
+                                value="region-east"
+                                data-i18n="region_east"
+                            >
+                                Eastern Emergency Region
+                            </option>
+
+                            <option
+                                value="region-south"
+                                data-i18n="region_south"
+                            >
+                                Southern Support Region
+                            </option>
+
+                            <option
+                                value="region-west"
+                                data-i18n="region_west"
+                            >
+                                Western Crisis Region
+                            </option>
+
+                        </select>
+                    </div>
+
+                </fieldset>
+
+
+                <!-- Pickup address -->
+                <fieldset
+                    id="pickup-address-section"
+                    class="form-group pickup-address-section"
+                    hidden
+                >
+
+                    <legend data-i18n="legend_pickup_address">
+                        4. Enter the collection address
+                    </legend>
+
+                    <p data-i18n="pickup_postal_notice">
+                        Collection is available only when the first two digits
+                        of the postal code match the postal code of our office.
+                    </p>
+
+
+                    <div class="form-row">
+
+                        <div class="form-field street-field">
+
+                            <label
+                                for="street"
+                                data-i18n="street"
+                            >
+                                Street
+                            </label>
+
+                            <input
+                                class="form-control"
+                                type="text"
+                                id="street"
+                                name="street"
+                                placeholder="Enter street"
+                                data-i18n-placeholder="street_placeholder"
+                                autocomplete="street-address"
+                            >
+
+                        </div>
+
+
+                        <div class="form-field house-number-field">
+
+                            <label
+                                for="house-number"
+                                data-i18n="house_number"
+                            >
+                                House number
+                            </label>
+
+                            <input
+                                class="form-control"
+                                type="text"
+                                id="house-number"
+                                name="house_number"
+                                placeholder="Number"
+                                data-i18n-placeholder="house_number_placeholder"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-field postal-code-field">
+
+                            <label
+                                for="postal-code"
+                                data-i18n="postal_code"
+                            >
+                                Postal code
+                            </label>
+
+                            <input
+                                class="form-control"
+                                type="text"
+                                id="postal-code"
+                                name="postal_code"
+                                placeholder="10115"
+                                inputmode="numeric"
+                                maxlength="5"
+                                pattern="[0-9]{5}"
+                                autocomplete="postal-code"
+                            >
+
+                        </div>
+
+
+                        <div class="form-field city-field">
+
+                            <label
+                                for="city"
+                                data-i18n="city"
+                            >
+                                City
+                            </label>
+
+                            <input
+                                class="form-control"
+                                type="text"
+                                id="city"
+                                name="city"
+                                placeholder="Enter city"
+                                data-i18n-placeholder="city_placeholder"
+                                autocomplete="address-level2"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <p
+                        id="postal-code-message"
+                        class="form-message"
+                        aria-live="polite"
+                    ></p>
+
+                </fieldset>
+
+
+                <!-- Actions -->
+                <div class="form-actions">
+
+                    <button
+                        type="reset"
+                        class="secondary-button btn btn-outline-secondary"
+                        data-i18n="reset_button"
+                    >
+                        Reset form
+                    </button>
+
+                    <button
+                        type="submit"
+                        class="primary-button btn btn-primary"
+                        data-i18n="register_button"
+                    >
+                        Register donation
+                    </button>
+
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>&copy; 2026 ClotheShare</p>
+
+        <nav
+            aria-label="Legal and social navigation"
+            data-i18n-aria-label="footer_navigation"
+        >
+
+            <a
+                href="./public/datenschutz.html"
+                data-i18n="nav_privacy"
+            >
+                Privacy
+            </a>
+
+            <a
+                href="./public/impressum.html"
+                data-i18n="nav_imprint"
+            >
+                Imprint
+            </a>
+
+            <a
+                href="https://www.facebook.com/WebAppStartup"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Facebook
+            </a>
+
+            <a
+                href="https://www.instagram.com/WebAppStartup"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Instagram
+            </a>
+
+        </nav>
+    </footer>
+
+</body>
+</html>

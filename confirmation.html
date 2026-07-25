@@ -1,0 +1,315 @@
+<!-- Web project IU International -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title data-i18n="confirmation_page_title">
+        Donation Confirmation | ClotheShare
+    </title>
+
+    <!-- Bootstrap CSS Framework -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- ClotheShare CSS -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- ClotheShare JavaScript -->
+    <script src="./script.js" defer></script>
+</head>
+
+<body data-i18n-src="./assets/i18n/translation.json">
+
+    <header>
+        <div class="header-top">
+            <a
+                href="./index.html"
+                aria-label="ClotheShare home"
+                data-i18n-aria-label="home_aria"
+            >
+                <img
+                    class="logo"
+                    src="./assets/img/logo.png"
+                    alt="ClotheShare logo"
+                    data-i18n-alt="logo_alt"
+                >
+            </a>
+
+            <form class="search-form" action="#" method="get">
+                <label
+                    for="site-search"
+                    class="visually-hidden"
+                    data-i18n="search_label"
+                >
+                    Search website
+                </label>
+
+                <input
+                    class="form-control form-control-sm"
+                    type="search"
+                    id="site-search"
+                    name="search"
+                    placeholder="Search"
+                    data-i18n-placeholder="search_placeholder"
+                >
+
+                <button
+                    class="btn btn-outline-secondary btn-sm"
+                    type="submit"
+                    data-i18n="search_button"
+                >
+                    Search
+                </button>
+            </form>
+        </div>
+
+        <div class="head-name">
+            <h1 data-i18n="confirmation_header">
+                Donation Confirmation
+            </h1>
+        </div>
+
+        <nav
+            class="container"
+            aria-label="Main navigation"
+            data-i18n-aria-label="main_navigation"
+        >
+            <ul>
+                <li>
+                    <a href="./index.html" data-i18n="nav_home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./register.html" data-i18n="nav_register">
+                        Register Donation
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./public/map.html" data-i18n="nav_map">
+                        Map
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./public/contact.html" data-i18n="nav_contact">
+                        Contact
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./public/datenschutz.html" data-i18n="nav_privacy">
+                        Privacy
+                    </a>
+                </li>
+
+                <li>
+                    <a href="./public/impressum.html" data-i18n="nav_imprint">
+                        Imprint
+                    </a>
+                </li>
+
+                <li
+                    class="language-switcher"
+                    aria-label="Language selection"
+                    data-i18n-aria-label="language_selection"
+                >
+                    <button
+                        type="button"
+                        class="btn btn-outline-secondary btn-sm"
+                        data-language="en"
+                    >
+                        EN
+                    </button>
+
+                    <button
+                        type="button"
+                        class="btn btn-outline-secondary btn-sm"
+                        data-language="de"
+                    >
+                        DE
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main
+        id="confirmation-page"
+        class="confirmation-page"
+    >
+        <section
+            id="confirmation-content"
+            class="confirmation-section"
+            hidden
+        >
+            <h2 data-i18n="confirmation_success_title">
+                Donation successfully registered
+            </h2>
+
+            <p data-i18n="confirmation_success_text">
+                Thank you for supporting ClotheShare. Your donation
+                registration has been completed successfully.
+            </p>
+
+            <dl class="confirmation-details">
+                <div>
+                    <dt data-i18n="confirmation_reference">
+                        Registration reference
+                    </dt>
+                    <dd id="confirmation-reference"></dd>
+                </div>
+
+                <div>
+                    <dt data-i18n="donation_type">
+                        Donation method
+                    </dt>
+                    <dd id="confirmation-method"></dd>
+                </div>
+
+                <div>
+                    <dt data-i18n="clothing_type">
+                        Type of clothing
+                    </dt>
+                    <dd id="confirmation-clothing"></dd>
+                </div>
+
+                <div>
+                    <dt data-i18n="crisis_region">
+                        Crisis region
+                    </dt>
+                    <dd id="confirmation-region"></dd>
+                </div>
+
+                <div>
+                    <dt data-i18n="confirmation_date">
+                        Date
+                    </dt>
+                    <dd id="confirmation-date"></dd>
+                </div>
+
+                <div>
+                    <dt data-i18n="confirmation_time">
+                        Time
+                    </dt>
+                    <dd id="confirmation-time"></dd>
+                </div>
+
+                <div>
+                    <dt data-i18n="confirmation_location">
+                        Location
+                    </dt>
+                    <dd id="confirmation-location"></dd>
+                </div>
+            </dl>
+
+            <div class="confirmation-actions">
+                <button
+                    type="button"
+                    id="save-registration-button"
+                    class="primary-button btn btn-primary"
+                    data-i18n="save_registration"
+                >
+                    Save registration
+                </button>
+
+                <button
+                    type="button"
+                    id="new-registration-button"
+                    class="secondary-button btn btn-outline-secondary"
+                    data-i18n="new_registration"
+                >
+                    Register another donation
+                </button>
+            </div>
+
+            <p
+                id="save-status"
+                class="save-status"
+                aria-live="polite"
+            ></p>
+
+            <p
+                class="storage-notice"
+                data-i18n="storage_notice"
+            >
+                Saved registrations remain only in this browser on
+                this device. They are not transmitted to a server.
+            </p>
+        </section>
+
+        <section
+            id="confirmation-error"
+            class="confirmation-section"
+            hidden
+        >
+            <h2 data-i18n="confirmation_error_title">
+                No registration was found
+            </h2>
+
+            <p data-i18n="confirmation_error_text">
+                No current donation registration is available.
+                Please complete the registration form first.
+            </p>
+
+            <a
+                class="register-link"
+                href="./register.html"
+                data-i18n="open_registration"
+            >
+                Open donation registration
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ClotheShare</p>
+
+        <nav
+            aria-label="Legal and social navigation"
+            data-i18n-aria-label="footer_navigation"
+        >
+            <a
+                href="./public/datenschutz.html"
+                data-i18n="nav_privacy"
+            >
+                Privacy
+            </a>
+
+            <a
+                href="./public/impressum.html"
+                data-i18n="nav_imprint"
+            >
+                Imprint
+            </a>
+
+            <a
+                href="https://www.facebook.com/WebAppStartup"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Facebook
+            </a>
+
+            <a
+                href="https://www.instagram.com/WebAppStartup"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Instagram
+            </a>
+        </nav>
+    </footer>
+
+</body>
+</html>
